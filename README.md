@@ -113,6 +113,11 @@ Ours is behind the hosted models, which is why a key still unlocks them. When it
 enough to show one sense it was right on all 14 such lines. `research/README.md` has the
 full table and where it loses.
 
+## License
+
+MIT, see [LICENSE](LICENSE). The dictionary, model and libraries shipped with it keep their
+own licenses: [THIRD_PARTY_LICENSES.txt](extension/public/THIRD_PARTY_LICENSES.txt).
+
 ---
 
 Ömer Faruk Kavlak — [LinkedIn](https://www.linkedin.com/in/omerfarukkavlak/)

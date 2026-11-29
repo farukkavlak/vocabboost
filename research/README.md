@@ -5,6 +5,9 @@ How the extension's local model was built and measured. Nothing here ships direc
 
 What was learned along the way, including what didn't work, is in [NOTES.md](NOTES.md).
 
+The subtitle lines in `data/` come from OpenSubtitles (via OPUS) and are not covered by the
+repository's MIT license.
+
 ## The task
 
 A reader clicks a word in a subtitle line. WordNet lists the word's senses; the model
